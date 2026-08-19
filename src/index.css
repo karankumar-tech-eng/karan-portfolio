@@ -533,3 +533,93 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+
+/* ==========================================
+   MOBILE & TABLET RESPONSIVE STYLES
+   ========================================== */
+
+@media (max-width: 768px) {
+  /* 1. Navbar Adjustments */
+  .navbar {
+    padding: 1rem;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 0.8rem;
+    font-size: 0.85rem;
+    overflow-x: auto;
+    width: 100%;
+    padding-top: 0.8rem;
+  }
+
+  .nav-button {
+    display: none;
+  }
+
+  /* 2. Hero Section */
+  .hero-section {
+    padding: 2rem 1rem;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-content h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero-content h2 {
+    font-size: 1.5rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-buttons a {
+    width: 100%;
+    text-align: center;
+  }
+
+  .tech-badges-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* 3. About & Stats Grid */
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+
+  /* 4. Skills & Projects Grid */
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.8rem;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* 5. Contact Cards */
+  .contact-cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .contact-actions a {
+    width: 100%;
+    text-align: center;
+  }
+} 
